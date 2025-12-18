@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+
+    .navbar {
+      background-color: rgb(39, 9, 15);
+      padding: 15px;
+      text-align: center;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    #signout {
+      font-size: 25px;
+      padding: 30px 20px;
+      margin: 0 90px 0 0;
+      cursor: pointer;
+      
+    }
+
+    #signout:hover{
+        color:red;
+    }
+
+    .dashboard {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .dashboard-item {
+      border: 1px solid transparent;
+      padding: 20px;
+      margin: 10px;
+      text-align: center;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .dashboard-item:hover {
+      border: 1px solid red;
+    }
+  </style>
+  <title>Admin Dashboard</title>
+</head>
+<body>
+
+  <div class="navbar">
+    <h1>Admin Dashboard</h1>
+    <div id="signout" onclick="location='Login.html'">Log Out</div>
+  </div>
+
+  <a href="EmployeeData.jsp" style="text-decoration: none; color: inherit;">
+    <div class="dashboard-item">
+      <h2>Employee Management</h2>
+      
+      <!-- Add employee attendance content here -->
+    </div>
+  </a>
+
+  <a href="leaveManagement.jsp" style="text-decoration: none; color: inherit;">
+    <div class="dashboard-item">
+      <h2>Leave Management</h2>
+      <!-- Add employee attendance content here -->
+    </div>
+  </a>
+  
+  <a href="projectAss.jsp" style="text-decoration: none; color: inherit;">
+    <div class="dashboard-item">
+      <h2>Project-Management</h2>
+      <!-- Add content for another section -->
+    </div>
+  </a>
+  
+  
+<a href="Search.jsp" style="text-decoration: none; color: inherit;">
+    <div class="dashboard-item">
+      <h2>Search-Employee</h2>
+      <!-- Add content for another section -->
+    </div>
+  </a>  
+
+  <a href="Notification.jsp" style="text-decoration: none; color: inherit;">
+    <div class="dashboard-item">
+      <h2>Send Notification</h2>
+      <!-- Add content for another section -->
+    </div>
+  </a>
+
+</body>
+</html>

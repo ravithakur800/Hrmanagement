@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Details Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        form {
+            max-width: 600px;
+            width: 100%;
+            padding: 20px;
+            box-sizing: border-box;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        .form-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 16px;
+        }
+
+        .form-row label {
+            width: 45%;
+        }
+
+        .form-row input, .form-row select {
+            width: 50%;
+            box-sizing: border-box;
+            padding: 8px;
+        }
+
+        button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        button:hover {
+            background-color: rgb(255, 0, 0);
+        }
+
+        .back-button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .back-button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<!-- EmployeeForm.jsp -->
+<form  action="EmployeeInsertServlet" method="post" enctype="multipart/form-data">
+    <!-- form fields... -->
+
+
+    <h2>Register Here</h2>
+
+ <!--   <div class="form-row">
+        <label for="name">EmployeeId:</label>
+        <input type="text" id="name" name="employeeid" required>
+    </div>  -->
+
+    <div class="form-row">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+    </div>
+
+    <div class="form-row">
+        <label for="contactNo">Contact Number:</label>
+        <input type="tel" id="contactNo" name="contact" required>
+    </div>
+
+    <div class="form-row">
+        <label for="jobTitle">Job Title:</label>
+        <input type="text" id="jobTitle" name="jobtitle" required>
+    </div>
+
+    <div class="form-row">
+        <label for="department">Department:</label>
+        <input type="text" id="department" name="department" required>
+    </div>
+    
+    <div class="form-row">
+        <label for="department">Email:</label>
+        <input type="text" id="email" name="mail" required>
+    </div>
+
+   
+    
+
+    <div class="form-row">
+        <label for="department">UserName:</label>
+        <input type="text" id="department" name="username" required>
+    </div>
+
+    <div class="form-row">
+        <label for="department">UserPassword:</label>
+        <input type="text" id="department" name="password" required>
+    </div>
+
+    <div class="form-row">
+        <label for="role">Role:</label>
+        <select id="role" name="role" required>
+            <option value="Employee">Employee</option>
+            <option value="Admin">Admin</option>
+        </select>
+     </div>
+         
+         
+    </div>
+    
+        <div class="form-row">
+        <label for="department">Image:</label>
+        <input type="file" name="image">
+    </div>  
+       
+       <button type="submit">Submit</button>
+         
+</form>
+<!--    <button id="captureButton">Click Here to Capture Image</button>
+
+    <script>
+        document.getElementById('captureButton').addEventListener('click', function() {
+            // Send a request to the servlet when the button is clicked
+            fetch('capture')
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('Network response was not ok');
+                    }
+                    return response.blob();
+                })
+                .then(blob => {
+                    // Create a link to download the captured image
+                    const url = window.URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = 'captured_image.jpg';
+                    document.body.appendChild(a);
+                    a.click();
+                    document.body.removeChild(a);
+                    window.URL.revokeObjectURL(url);
+                })
+                .catch(error => {
+                    console.error('There was a problem with the fetch operation:', error);
+                });
+        });
+    </script>   
+    <button onclick="captureImage()">Capture Image</button>
+    <script>
+        function captureImage() {
+            // Use AJAX to call the servlet and trigger Java code execution
+            var xhr = new XMLHttpRequest();
+            xhr.open("POST", "captureImage", true);
+            xhr.onreadystatechange = function () {
+                if (xhr.readyState === 4) {
+                    if (xhr.status === 200) {
+                        alert(xhr.responseText);
+                    } else {
+                        alert("Error capturing image");
+                    }
+                }
+            };
+            xhr.send();
+        }
+    </script>
+    
+-->
+   
+
+
+
+</body>
+</html>
+	
